@@ -1,0 +1,38 @@
+===== Logistic Regression =====
+Accuracy: 0.9846
+              precision    recall  f1-score   support
+
+           0     0.9837    0.9837    0.9837       369
+           1     0.9827    0.9827    0.9827       346
+           2     1.0000    1.0000    1.0000        64
+
+    accuracy                         0.9846       779
+   macro avg     0.9888    0.9888    0.9888       779
+weighted avg     0.9846    0.9846    0.9846       779
+
+
+===== Random Forest =====
+Accuracy: 0.9974
+              precision    recall  f1-score   support
+
+           0     0.9946    1.0000    0.9973       369
+           1     1.0000    0.9942    0.9971       346
+           2     1.0000    1.0000    1.0000        64
+
+    accuracy                         0.9974       779
+   macro avg     0.9982    0.9981    0.9981       779
+weighted avg     0.9974    0.9974    0.9974       779
+
+
+===== Gradient Boosting =====
+Accuracy: 0.9974
+              precision    recall  f1-score   support
+
+           0     0.9946    1.0000    0.9973       369
+           1     1.0000    0.9942    0.9971       346
+           2     1.0000    1.0000    1.0000        64
+
+    accuracy                         0.9974       779
+   macro avg     0.9982    0.9981    0.9981       779
+weighted avg     0.9974    0.9974    0.9974       779
+

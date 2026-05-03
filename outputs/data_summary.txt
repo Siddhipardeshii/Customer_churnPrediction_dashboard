@@ -1,0 +1,32 @@
+Shape: (3895, 29)
+
+provider                      str
+app_name                      str
+app_id                        str
+review_id                     str
+review_text                   str
+rating                      int64
+review_date                   str
+thumbs_up_count             int64
+app_version                   str
+reply_content                 str
+reply_date                    str
+source                        str
+country                       str
+language                      str
+extracted_at                  str
+has_reply                   int64
+clean_text                    str
+word_count                  int64
+sentiment_score           float64
+sentiment_label               str
+contains_network_issue      int64
+contains_billing_issue      int64
+contains_support_issue      int64
+contains_app_bug_issue      int64
+contains_pricing_issue      int64
+contains_churn_phrase       int64
+exclamation_count           int64
+reply_delay_days          float64
+churn_intent_label          int64
+dtype: object
